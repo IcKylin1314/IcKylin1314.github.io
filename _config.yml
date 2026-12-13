@@ -116,5 +116,5 @@ theme: butterfly
 ## Docs: https://hexo.io/docs/one-command-deployment
 deploy:
   type: git
-  repository: https://github.com/IcKylin1314/IcKylin1314.github.io.git #你的仓库地址
+  repository: git@github.com:IcKylin1314/IcKylin1314.github.io.git #你的仓库地址
   branch: main
